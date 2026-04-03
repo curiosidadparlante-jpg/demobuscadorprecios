@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+/* ═══════════════════════════════════════════════
+   Design Tokens — CMD Soluciones Brand
+   ═══════════════════════════════════════════════ */
+:root {
+  --yellow: #FFE100;
+  --green: #2D8F5E;
+  --coral: #C0443C;
+  --blue: #3460A8;
+  --purple: #7C4DFF;
+  --black: #000000;
+  --white: #FFFFFF;
+  --ivory: #F9F7F2;
+
+  /* Semantic Mapping */
+  --bg-base: var(--ivory);
+  --bg-card: var(--white);
+  --primary: var(--black);
+  --accent: var(--coral);
+  --highlight: var(--yellow);
+  --text-primary: var(--black);
+  --text-secondary: rgba(0, 0, 0, 0.45);
+  --border: rgba(0, 0, 0, 0.06);
+
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Reset ── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg-base);
+}
+
+#root {
+  width: 100%;
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--black);
+}
+
+/* ── Typography ── */
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+input,
+select {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* ── Scrollbar — Hidden ── */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+/* ── Utility Classes ── */
+.text-olive {
+  color: var(--accent);
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mt-6 {
+  margin-top: 1.5rem;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+/* ── PDF Rejection UI ── */
+.pdf-rejected-container {
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.pdf-rejected-subtitle {
+  color: var(--text-secondary);
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.ilovepdf-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background: var(--bg-card);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.pdf-step {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.step-number {
+  background: var(--black);
+  color: var(--white);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.step-action {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ilovepdf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--black);
+  color: var(--white);
+  padding: 0.6rem 1.2rem;
+  border-radius: 0;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease;
+  width: fit-content;
+}
+
+.ilovepdf-btn:hover {
+  background: var(--coral);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(192, 68, 60, 0.3);
+}
+
+.step-hint {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.miniature-dropzone {
+  border: 2px dashed var(--border);
+  padding: 1.5rem;
+  border-radius: 0;
+  transition: all 0.2s ease;
+  background: var(--ivory);
+}
+
+.miniature-dropzone:hover {
+  border-color: var(--coral);
+  background: var(--white);
+}
+
+.pdf-rejected-footer {
+  display: flex;
+  justify-content: center;
+}
+
+.cancel-btn {
+  background: transparent;
+  border: 2px solid var(--black);
+  color: var(--black);
+  padding: 0.5rem 1.5rem;
+  border-radius: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cancel-btn:hover {
+  background: var(--black);
+  color: var(--white);
+}
+
+/* Multiplier Sleek UI */
+.multiplier-sleek-ui {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  background-color: var(--ivory);
+  border: 2px solid var(--black);
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  width: fit-content;
+}
+
+.multiplier-sleek-label {
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: var(--black);
+  white-space: nowrap;
+}
+
+.multiplier-sleek-slider {
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  width: 120px;
+}
+
+.multiplier-sleek-slider::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 6px;
+  background: var(--black);
+  border-radius: 3px;
+}
+
+.multiplier-sleek-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 3px solid var(--coral);
+  margin-top: -5px;
+}
+
+.multiplier-sleek-input {
+  width: 50px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  background: transparent;
+  outline: none;
+  color: var(--black);
+  text-align: right;
+  padding: 0;
+}
+
+.multiplier-sleek-sync-btn {
+  background-color: var(--black);
+  color: var(--white);
+  border: 2px solid var(--black);
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.multiplier-sleek-sync-btn:hover:not(:disabled) {
+  background-color: var(--coral);
+  border-color: var(--coral);
+}
